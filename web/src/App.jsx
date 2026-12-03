@@ -232,7 +232,7 @@ export default function App() {
             {t.heroSub}
           </p>
 
-          <div className="mt-8" ref={resultRef}>
+          <div className="mt-8 scroll-mt-24" ref={resultRef}>
             {stage === 'result' && results ? (
               <ResultView
                 photoUrl={photoUrl}

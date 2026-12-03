@@ -12,7 +12,7 @@ export const STRINGS = {
     dropHere: 'Drop the leaf photo here',
     analysing: 'Analysing your leaf…',
     analysingSub:
-      'The free server wakes up on the first scan, so it can take up to a minute. Usually it takes just a few seconds.',
+      'The free server wakes up on the first scan, so it can take up to two minutes. Usually it takes just a few seconds.',
     diagnosis: 'Diagnosis',
     confidence: 'Confidence',
     treatment: 'What to do',
@@ -59,7 +59,7 @@ export const STRINGS = {
     dropHere: 'पत्ती की फोटो यहाँ छोड़ें',
     analysing: 'आपकी पत्ती की जाँच हो रही है…',
     analysingSub:
-      'पहले स्कैन पर मुफ़्त सर्वर जागने में एक मिनट तक लग सकता है। आमतौर पर कुछ ही सेकंड लगते हैं।',
+      'पहले स्कैन पर मुफ़्त सर्वर जागने में दो मिनट तक लग सकते हैं। आमतौर पर कुछ ही सेकंड लगते हैं।',
     diagnosis: 'निदान',
     confidence: 'विश्वास',
     treatment: 'क्या करें',
