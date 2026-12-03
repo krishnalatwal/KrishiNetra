@@ -129,6 +129,8 @@ Tomato – Healthy
 
 Images are resized and normalized before being used for training the CNN model.
 
+> **Note:** the training images themselves are not stored in this repo (they were ~170 MB). Download the PlantVillage dataset and place it in `ai-model/dataset/`, then retrain with `ai-model/train_model.py`. The trained model used by the backend lives at `backend/model/crop_disease_model.h5`.
+
 ---
 
 ## Machine Learning Approach
