@@ -1,0 +1,111 @@
+export const STRINGS = {
+  en: {
+    tagline: 'Leaf Doctor',
+    heroTitle: 'Is your leaf sick? Find out in seconds.',
+    heroSub:
+      'Photograph a tomato, potato or pepper leaf and KrishiNetra will tell you the disease — and what to do about it. Free, no sign-up.',
+    uploadTitle: 'Photograph a leaf',
+    uploadHint:
+      'Take a clear photo of one leaf in daylight, filling the frame. The clearer the leaf, the better the diagnosis.',
+    takePhoto: 'Take a photo',
+    chooseFile: 'Choose from gallery',
+    dropHere: 'Drop the leaf photo here',
+    analysing: 'Analysing your leaf…',
+    analysingSub:
+      'The free server wakes up on the first scan, so it can take up to a minute. Usually it takes just a few seconds.',
+    diagnosis: 'Diagnosis',
+    confidence: 'Confidence',
+    treatment: 'What to do',
+    otherPossibilities: 'Other possibilities',
+    healthyNote: 'Your crop looks healthy. Keep watering regularly and check again if spots appear.',
+    downloadCard: 'Download result card',
+    copySummary: 'Copy for WhatsApp',
+    copied: 'Copied! Paste it in WhatsApp.',
+    copyFailed: 'Copy did not work — long-press the text to copy it yourself.',
+    scanAnother: 'Scan another leaf',
+    recentScans: 'Recent scans',
+    clearHistory: 'Clear',
+    noHistory: 'Your recent scans will appear here.',
+    howTitle: 'How it works',
+    step1Title: 'Photograph the leaf',
+    step1Text: 'One leaf, in daylight, filling the frame.',
+    step2Title: 'AI reads the disease',
+    step2Text: 'A model trained on thousands of leaf photos spots the problem.',
+    step3Title: 'Get treatment advice',
+    step3Text: 'Simple steps in English or Hindi, ready to share on WhatsApp.',
+    cropsTitle: 'Works for these crops',
+    cropsSub: 'Tomato, potato and pepper — 8 conditions in total:',
+    accuracyNote:
+      'Tested on 24 sample leaves: 92% correct. Early blight is sometimes confused with bacterial spot — when in doubt, ask your local agriculture expert.',
+    disclaimer:
+      'KrishiNetra gives guidance, not a guarantee. It is a free tool built on the public PlantVillage dataset.',
+    errNotImage: 'That file is not a photo. Please choose a JPG or PNG image of a leaf.',
+    errTooLarge: 'That photo is over 10 MB. Please take a smaller photo and try again.',
+    errNetwork: 'Could not reach the server. Check your connection and try again.',
+    errServer: 'Something went wrong on the server. Please try again in a moment.',
+    errModel: 'The model is not ready yet. Please try again later.',
+    footer: 'Made for farmers, free forever.',
+  },
+  hi: {
+    tagline: 'पत्ती डॉक्टर',
+    heroTitle: 'क्या आपकी पत्ती बीमार है? सेकंडों में जानें।',
+    heroSub:
+      'टमाटर, आलू या मिर्च की पत्ती की फोटो लें — KrishiNetra बीमारी और उसका इलाज बताएगा। मुफ़्त, बिना साइन-अप के।',
+    uploadTitle: 'पत्ती की फोटो लें',
+    uploadHint:
+      'दिन की रोशनी में एक पत्ती की साफ़ फोटो लें। पत्ती जितनी साफ़ होगी, निदान उतना बेहतर होगा।',
+    takePhoto: 'फोटो लें',
+    chooseFile: 'गैलरी से चुनें',
+    dropHere: 'पत्ती की फोटो यहाँ छोड़ें',
+    analysing: 'आपकी पत्ती की जाँच हो रही है…',
+    analysingSub:
+      'पहले स्कैन पर मुफ़्त सर्वर जागने में एक मिनट तक लग सकता है। आमतौर पर कुछ ही सेकंड लगते हैं।',
+    diagnosis: 'निदान',
+    confidence: 'विश्वास',
+    treatment: 'क्या करें',
+    otherPossibilities: 'अन्य संभावनाएँ',
+    healthyNote: 'आपकी फसल स्वस्थ दिख रही है। नियमित पानी देते रहें, और धब्बे दिखें तो फिर से जाँचें।',
+    downloadCard: 'रिज़ल्ट कार्ड डाउनलोड करें',
+    copySummary: 'WhatsApp के लिए कॉपी करें',
+    copied: 'कॉपी हो गया! WhatsApp में पेस्ट करें।',
+    copyFailed: 'कॉपी नहीं हुआ — टेक्स्ट को देर तक दबाकर खुद कॉपी करें।',
+    scanAnother: 'दूसरी पत्ती स्कैन करें',
+    recentScans: 'हाल के स्कैन',
+    clearHistory: 'साफ़ करें',
+    noHistory: 'आपके हाल के स्कैन यहाँ दिखेंगे।',
+    howTitle: 'यह कैसे काम करता है',
+    step1Title: 'पत्ती की फोटो लें',
+    step1Text: 'एक पत्ती, दिन की रोशनी में, पूरे फ्रेम में।',
+    step2Title: 'AI बीमारी पहचानता है',
+    step2Text: 'हज़ारों पत्तियों की फोटो पर प्रशिक्षित मॉडल समस्या पहचानता है।',
+    step3Title: 'इलाज की सलाह पाएँ',
+    step3Text: 'हिंदी या अंग्रेज़ी में आसान उपाय — WhatsApp पर साझा करने के लिए तैयार।',
+    cropsTitle: 'इन फसलों के लिए काम करता है',
+    cropsSub: 'टमाटर, आलू और मिर्च — कुल 8 स्थितियाँ:',
+    accuracyNote:
+      '24 नमूना पत्तियों पर परीक्षण: 92% सही। अर्ली ब्लाइट कभी-कभी बैक्टीरियल स्पॉट से भ्रमित होता है — संदेह हो तो अपने स्थानीय कृषि विशेषज्ञ से पूछें।',
+    disclaimer:
+      'KrishiNetra मार्गदर्शन देता है, गारंटी नहीं। यह सार्वजनिक PlantVillage डेटासेट पर बना एक मुफ़्त टूल है।',
+    errNotImage: 'यह फ़ाइल फोटो नहीं है। कृपया पत्ती की JPG या PNG फोटो चुनें।',
+    errTooLarge: 'यह फोटो 10 MB से बड़ी है। कृपया छोटी फोटो लेकर फिर से कोशिश करें।',
+    errNetwork: 'सर्वर से संपर्क नहीं हो सका। अपना कनेक्शन जाँचें और फिर से कोशिश करें।',
+    errServer: 'सर्वर में कुछ गड़बड़ हुई। कृपया थोड़ी देर में फिर से कोशिश करें।',
+    errModel: 'मॉडल अभी तैयार नहीं है। कृपया बाद में फिर से कोशिश करें।',
+    footer: 'किसानों के लिए बनाया गया, हमेशा मुफ़्त।',
+  },
+}
+
+export const CLASSES = [
+  'Pepper Bacterial Spot',
+  'Pepper Healthy',
+  'Potato Early Blight',
+  'Potato Late Blight',
+  'Potato Healthy',
+  'Tomato Early Blight',
+  'Tomato Late Blight',
+  'Tomato Healthy',
+]
+
+export function isHealthy(disease) {
+  return disease.toLowerCase().includes('healthy')
+}
