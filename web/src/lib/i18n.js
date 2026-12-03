@@ -6,7 +6,7 @@ export const STRINGS = {
       'Photograph a tomato, potato or pepper leaf and KrishiNetra will tell you the disease — and what to do about it. Free, no sign-up.',
     uploadTitle: 'Photograph a leaf',
     uploadHint:
-      'Take a clear photo of one leaf in daylight, filling the frame. The clearer the leaf, the better the diagnosis.',
+      'Take a clear photo of one leaf in daylight, filling the frame. Leaf only — the model cannot diagnose fruit, stems or a whole plant yet. The clearer the leaf, the better the diagnosis.',
     takePhoto: 'Take a photo',
     chooseFile: 'Choose from gallery',
     dropHere: 'Drop the leaf photo here',
@@ -53,7 +53,7 @@ export const STRINGS = {
       'टमाटर, आलू या मिर्च की पत्ती की फोटो लें — KrishiNetra बीमारी और उसका इलाज बताएगा। मुफ़्त, बिना साइन-अप के।',
     uploadTitle: 'पत्ती की फोटो लें',
     uploadHint:
-      'दिन की रोशनी में एक पत्ती की साफ़ फोटो लें। पत्ती जितनी साफ़ होगी, निदान उतना बेहतर होगा।',
+      'दिन की रोशनी में एक पत्ती की साफ़ फोटो लें। सिर्फ़ पत्ती — फल, तना या पूरा पौधा अभी जाँच नहीं सकता। पत्ती जितनी साफ़ होगी, निदान उतना बेहतर होगा।',
     takePhoto: 'फोटो लें',
     chooseFile: 'गैलरी से चुनें',
     dropHere: 'पत्ती की फोटो यहाँ छोड़ें',
