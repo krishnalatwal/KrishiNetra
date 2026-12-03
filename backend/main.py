@@ -1,12 +1,25 @@
-from fastapi import FastAPI, UploadFile, File
+from fastapi import FastAPI, UploadFile, File, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
+from pathlib import Path
 from PIL import Image
 import numpy as np
 import tensorflow as tf
 import io
 
-app = FastAPI()
+app = FastAPI(title="KrishiNetra API")
 
-model = None
+# Public demo API: allow any origin for v1. Tighten to the website's
+# domain (e.g. https://krishinetra.vercel.app) once it is live.
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_methods=["POST", "GET"],
+    allow_headers=["*"],
+)
+
+BASE_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BASE_DIR / "model" / "crop_disease_model.h5"
+MAX_UPLOAD_BYTES = 10 * 1024 * 1024  # 10 MB
 
 class_names = [
     "Pepper Bacterial Spot",
@@ -54,11 +67,12 @@ TREATMENTS = {
     }
 }
 
+model = None
 try:
-    model = tf.keras.models.load_model("model/crop_disease_model.h5")
+    model = tf.keras.models.load_model(str(MODEL_PATH))
     print("Model loaded successfully")
-except:
-    print("Model not found yet. Prediction will be disabled.")
+except Exception as e:
+    print(f"Model not loaded ({e}). Prediction will be disabled.")
 
 
 @app.get("/")
@@ -71,8 +85,20 @@ async def predict(file: UploadFile = File(...), lang: str = "en"):
 
     image_bytes = await file.read()
 
-    image = Image.open(io.BytesIO(image_bytes))
-    image = image.resize((224,224))
+    if len(image_bytes) == 0:
+        raise HTTPException(status_code=400, detail="Empty file")
+    if len(image_bytes) > MAX_UPLOAD_BYTES:
+        raise HTTPException(status_code=413, detail="Image too large (max 10 MB)")
+
+    try:
+        image = Image.open(io.BytesIO(image_bytes))
+        image.load()
+    except Exception:
+        raise HTTPException(status_code=400, detail="Uploaded file is not a valid image")
+
+    # convert("RGB") handles PNGs with transparency and grayscale images,
+    # which would otherwise arrive as 4- or 1-channel arrays.
+    image = image.convert("RGB").resize((224, 224))
 
     image_array = np.array(image) / 255.0
     image_array = np.expand_dims(image_array, axis=0)
