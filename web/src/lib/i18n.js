@@ -36,7 +36,7 @@ export const STRINGS = {
     cropsTitle: 'Works for these crops',
     cropsSub: 'Tomato, potato and pepper — 8 conditions in total:',
     accuracyNote:
-      'Tested on 24 sample leaves: 92% correct. Early blight is sometimes confused with bacterial spot — when in doubt, ask your local agriculture expert.',
+      'Tested on 910 sample leaves: 93.6% correct. Early blight is sometimes confused with late blight — when in doubt, ask your local agriculture expert.',
     disclaimer:
       'KrishiNetra gives guidance, not a guarantee. It is a free tool built on the public PlantVillage dataset.',
     errNotImage: 'That file is not a photo. Please choose a JPG or PNG image of a leaf.',
@@ -83,7 +83,7 @@ export const STRINGS = {
     cropsTitle: 'इन फसलों के लिए काम करता है',
     cropsSub: 'टमाटर, आलू और मिर्च — कुल 8 स्थितियाँ:',
     accuracyNote:
-      '24 नमूना पत्तियों पर परीक्षण: 92% सही। अर्ली ब्लाइट कभी-कभी बैक्टीरियल स्पॉट से भ्रमित होता है — संदेह हो तो अपने स्थानीय कृषि विशेषज्ञ से पूछें।',
+      '910 नमूना पत्तियों पर परीक्षण: 93.6% सही। अर्ली ब्लाइट कभी-कभी लेट ब्लाइट से भ्रमित होता है — संदेह हो तो अपने स्थानीय कृषि विशेषज्ञ से पूछें।',
     disclaimer:
       'KrishiNetra मार्गदर्शन देता है, गारंटी नहीं। यह सार्वजनिक PlantVillage डेटासेट पर बना एक मुफ़्त टूल है।',
     errNotImage: 'यह फ़ाइल फोटो नहीं है। कृपया पत्ती की JPG या PNG फोटो चुनें।',
